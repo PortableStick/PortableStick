@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+  <defs>
+    <radialGradient id="halo" cx="80%" cy="115%" r="70%" fx="80%" fy="115%">
+      <stop offset="0" stop-color="#8f35b5" stop-opacity=".4"/>
+      <stop offset=".65" stop-color="#8f35b5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="liquid" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#c3a6ef"/><stop offset=".55" stop-color="#9550c8"/><stop offset="1" stop-color="#6a2392"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 .86  0 0 0 0 .82  0 0 0 0 .97  0 0 0 9 -6.2"/>
+    </filter>
+    <filter id="goo" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="12" result="b"/>
+      <feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9" result="g"/>
+      <feComposite in="SourceGraphic" in2="g" operator="atop"/>
+    </filter>
+    <clipPath id="clip"><rect width="1200" height="260" rx="14"/></clipPath>
+  </defs>
+  <rect width="1200" height="260" rx="14" fill="#0b0614"/>
+  <rect width="1200" height="260" rx="14" fill="url(#halo)"/>
+  <rect width="1200" height="260" rx="14" filter="url(#grain)" opacity=".16"/>
+  <g clip-path="url(#clip)"><g filter="url(#goo)" fill="url(#liquid)" transform="translate(960 120) scale(0.85) translate(-600 -150)">
+    <path><animate attributeName="d" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1; .45 0 .55 1; .45 0 .55 1" values="M720,150 C720,212 668,246 600,246 C528,246 476,208 476,150 C476,88 532,52 600,52 C672,52 720,90 720,150Z;
+                M732,160 C722,226 654,244 592,240 C522,236 470,198 476,140 C482,80 548,42 612,50 C682,58 742,96 732,160Z;
+                M708,142 C722,206 672,254 604,252 C538,250 486,222 482,160 C478,96 526,56 592,48 C662,40 696,82 708,142Z;
+                M720,150 C720,212 668,246 600,246 C528,246 476,208 476,150 C476,88 532,52 600,52 C672,52 720,90 720,150Z"/></path>
+    <circle r="22"><animateMotion dur="11s" repeatCount="indefinite" path="M760,120 C820,60 840,190 770,200 C730,205 720,150 760,120Z"/></circle>
+  </g></g>
+  <text x="80" y="146" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="34" fill="#dcd0f8"><tspan fill="#9550c8">~</tspan>/portablestick <tspan fill="#9550c8">$</tspan></text>
+  <rect x="438" y="118" width="18" height="34" fill="#dcd0f8"><animate attributeName="opacity" values="1;0;1" dur="1.1s" calcMode="discrete" repeatCount="indefinite"/></rect>
+</svg>
