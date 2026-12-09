@@ -40,38 +40,12 @@ I like taking existing hardware apart to understand its firmware and protocols, 
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td valign="top">
 
 #### [thinkdiag-custom-fw](https://github.com/PortableStick/thinkdiag-custom-fw)
 Custom firmware for a ThinkDiag car diagnostic dongle, written in bare-metal C for its ARM Cortex-M microcontroller.
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![ARM](https://img.shields.io/badge/ARM-0091BD?style=flat-square&logo=arm&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-#### [Wireless voltmeter pen](https://github.com/PortableStick/PortfolioBUT)
-Voltage acquisition through an SPI ADC (analog-to-digital converter), with the reading shown remotely on an STM32 board running FreeRTOS and TouchGFX.
-
-![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-5DA03D?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### [ATtiny85 heart rate monitor](https://github.com/PortableStick/PortfolioBUT)
-Pulse sensor built around an ATtiny85, from the board design to the display code.
-
-![AVR](https://img.shields.io/badge/AVR-E51F2F?style=flat-square) ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-#### [Line-following robot](https://github.com/PortableStick/PortfolioBUT)
-Hardwired logic board for a line-following robot.
-
-![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
 
 </td>
 </tr>
